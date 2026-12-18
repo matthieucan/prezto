@@ -45,6 +45,7 @@ alias webserv='python3 -m http.server 8000'
 alias osm='telnet mapscii.me'
 alias vlcgif='vlc --demux=avformat'
 alias r='ranger'
+alias paste-png='xclip -selection clipboard -t image/png -o'
 
 # monitor disk I/O
 alias iotop='sudo iotop'
